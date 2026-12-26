@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sesgames.github.io/sitemap.xml
